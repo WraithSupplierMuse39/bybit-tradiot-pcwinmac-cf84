@@ -1,4 +1,4 @@
-# 
+# Último bybit trading bot plugins for Mac OS | Profesional bybit trading bot plugins for PC Windows. Featuring API de intercambio centralizado and pools de liquidez DEX — optimized for maximum performance.
 
 
 
